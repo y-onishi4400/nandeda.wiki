@@ -61,7 +61,7 @@ $ rails g devise User
 ↓
 ```
       invoke  active_record
-      create    db/migrate/20180909212437_devise_create_users.rb
+      create    db/migrate/xxxxxxxxxx_devise_create_users.rb
       create    app/models/user.rb
       invoke    test_unit
       create      test/models/user_test.rb
